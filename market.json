@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "packages": [
+    {
+      "id": "sin",
+      "name": "Sine model",
+      "description": "Predicts sine values from an input angle.",
+      "manifest_url": "https://georgetepak.github.io/esp-watch-ai-market/packages/sin/manifest.json",
+      "tflite_url": "https://georgetepak.github.io/esp-watch-ai-market/packages/sin/sin.tflite",
+      "wasm_url": "https://georgetepak.github.io/esp-watch-ai-market/packages/sin/wamr_tensor_bridge.wasm"
+    }
+  ]
+}
