@@ -1,0 +1,6 @@
+{
+    "version": 1,
+    "nameTfliteFile":"sin",
+    "nameWasmFile":"wamr_tensor_bridge",
+    "tensorArea_in_KB": 2
+}
